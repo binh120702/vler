@@ -2,6 +2,8 @@
 
 A modular system for extracting entities from Vietnamese legal documents using large language models (LLMs), applying filtering rules, and extracting relationships based on configurable rules. Features both programmatic API and interactive Streamlit web interface.
 
+Colab notebook: &nbsp;[<img align="center" src="https://colab.research.google.com/assets/colab-badge.svg" />](https://colab.research.google.com/drive/1mws8_1zCeY9fzXQjoliVS3Fmfff56men?usp=sharing)
+
 ## Features
 
 - **Modular architecture**: Clean separation of concerns with configurable components
@@ -83,6 +85,8 @@ Export results in various formats and view highlighted text with annotations.
 ![Export Tab](img/export.png)
 
 ### 💻 Programmatic usage
+
+Example notebook: [test_new_pipeline.ipynb](test_new_pipeline.ipynb)
 
 ```python
 from src.pipeline import VietnameseLegalNERPipeline
