@@ -1,0 +1,35 @@
+"""
+Requirements for the Vietnamese Legal Entity Recognition system.
+"""
+
+# Core dependencies
+openai>=1.0.0
+python-dotenv>=1.0.0
+tiktoken>=0.5.0
+
+# Vietnamese text processing
+underthesea>=1.3.0
+
+# Data processing
+pandas>=1.5.0
+numpy>=1.24.0
+
+# Progress bars and utilities
+tqdm>=4.64.0
+
+# Streamlit UI dependencies
+streamlit>=1.28.0
+plotly>=5.15.0
+networkx>=3.0
+st-annotated-text>=0.0.1
+streamlit-agraph>=0.0.60
+
+# Optional: For advanced text processing
+spacy>=3.5.0
+transformers>=4.20.0
+
+# Development dependencies (optional)
+pytest>=7.0.0
+black>=22.0.0
+flake8>=5.0.0
+mypy>=1.0.0

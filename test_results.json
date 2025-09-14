@@ -1,0 +1,1110 @@
+{
+  "text": "\nBản án về tranh chấp đòi quyền sử dụng đất số 461/2023/DS-PT\nTÒA ÁN NHÂN DÂN TỈNH TIỀN GIANG\nBẢN ÁN 461/2023/DS-PT NGÀY 25/08/2023 VỀ TRANH CHẤP ĐÒI QUYỀN SỬ DỤNG ĐẤT\n\nNgày 25 tháng 8 năm 2023, tại trụ sở Tòa án nhân dân tỉnh Tiền Giang xét xử phúc thẩm công khai vụ án thụ lý số 85/2023/TLPT-DS ngày 08 tháng 3 năm 2023 về việc tranh chấp \"Đòi quyền sử dụng đất\".\n\nDo Bản án dân sự sơ thẩm số 07/2023/DS-ST ngày 11 tháng 01 năm 2023 của Toà án nhân dân huyện C, tỉnh Tiền Giang bị kháng cáo.\n\nTheo Quyết định đưa vụ án ra xét xử phúc thẩm số 495/2023/QĐ-PT ngày 23 tháng 3 năm 2023, giữa các đương sự:\n- Nguyên đơn: Ông Nguyễn Văn T, sinh năm 1955 (có mặt);\nĐịa chỉ: Ấp B, xã T, huyện C, tỉnh Tiền Giang.\nNgười đại diện theo ủy quyền: Ông Bùi Quang N, sinh năm 1956 (có mặt); \nĐịa chỉ: Tổ H, khu B, thị trấn C, huyện C, tỉnh Tiền Giang.\n- Bị đơn: Bà Nguyễn Thị S, sinh năm 1969;\nĐịa chỉ: Ấp B, xã T, huyện C, tỉnh Tiền Giang.\n",
+  "name": "test_case.txt",
+  "entities": [],
+  "relationships": [
+    {
+      "source": {
+        "start": 8,
+        "end": 13,
+        "type": "DOCID",
+        "preview": "461 / 2023 / DS-PT",
+        "uid": "c92b2dd9-ca21-440a-b32f-2a3ed7bde38d",
+        "sent_id": 0
+      },
+      "target": {
+        "start": 0,
+        "end": 3,
+        "type": "COURT",
+        "preview": "TÒA ÁN NHÂN DÂN TỈNH TIỀN GIANG",
+        "uid": "fa8faef0-d78b-42b7-89f9-9ba09548f929",
+        "sent_id": 1
+      },
+      "relationship": "is_issued_by",
+      "confidence": 1.0
+    },
+    {
+      "source": {
+        "start": 0,
+        "end": 3,
+        "type": "COURT",
+        "preview": "TÒA ÁN NHÂN DÂN TỈNH TIỀN GIANG",
+        "uid": "fa8faef0-d78b-42b7-89f9-9ba09548f929",
+        "sent_id": 1
+      },
+      "target": {
+        "start": 0,
+        "end": 6,
+        "type": "STATUTE",
+        "preview": "BẢN ÁN 461 / 2023 / DS-PT",
+        "uid": "a347bcbc-05b1-43ed-928b-0eadd251f4c8",
+        "sent_id": 2
+      },
+      "relationship": "applies_in",
+      "confidence": 1.0
+    },
+    {
+      "source": {
+        "start": 0,
+        "end": 3,
+        "type": "COURT",
+        "preview": "TÒA ÁN NHÂN DÂN TỈNH TIỀN GIANG",
+        "uid": "fa8faef0-d78b-42b7-89f9-9ba09548f929",
+        "sent_id": 1
+      },
+      "target": {
+        "start": 1,
+        "end": 6,
+        "type": "DOCID",
+        "preview": "461 / 2023 / DS-PT",
+        "uid": "be1c01c8-1b74-44c2-a518-004b9871ca14",
+        "sent_id": 2
+      },
+      "relationship": "issues_as",
+      "confidence": 1.0
+    },
+    {
+      "source": {
+        "start": 0,
+        "end": 3,
+        "type": "COURT",
+        "preview": "TÒA ÁN NHÂN DÂN TỈNH TIỀN GIANG",
+        "uid": "fa8faef0-d78b-42b7-89f9-9ba09548f929",
+        "sent_id": 1
+      },
+      "target": {
+        "start": 12,
+        "end": 13,
+        "type": "LOC",
+        "preview": "Tiền Giang",
+        "uid": "1adc327c-83b6-4544-9f7b-f7a64453a7d6",
+        "sent_id": 3
+      },
+      "relationship": "is_located_in",
+      "confidence": 1.0
+    },
+    {
+      "source": {
+        "start": 0,
+        "end": 3,
+        "type": "COURT",
+        "preview": "TÒA ÁN NHÂN DÂN TỈNH TIỀN GIANG",
+        "uid": "fa8faef0-d78b-42b7-89f9-9ba09548f929",
+        "sent_id": 1
+      },
+      "target": {
+        "start": 20,
+        "end": 23,
+        "type": "DOCID",
+        "preview": "85/2023 / TLPT-DS",
+        "uid": "a60663be-0b4e-4a57-b686-2f6d41386d12",
+        "sent_id": 3
+      },
+      "relationship": "issues_as",
+      "confidence": 1.0
+    },
+    {
+      "source": {
+        "start": 0,
+        "end": 3,
+        "type": "COURT",
+        "preview": "TÒA ÁN NHÂN DÂN TỈNH TIỀN GIANG",
+        "uid": "fa8faef0-d78b-42b7-89f9-9ba09548f929",
+        "sent_id": 1
+      },
+      "target": {
+        "start": 21,
+        "end": 22,
+        "type": "LOC",
+        "preview": "Tiền Giang",
+        "uid": "7ec94806-fd5f-4a70-a02b-4a9f644193a9",
+        "sent_id": 4
+      },
+      "relationship": "is_located_in",
+      "confidence": 1.0
+    },
+    {
+      "source": {
+        "start": 0,
+        "end": 3,
+        "type": "COURT",
+        "preview": "TÒA ÁN NHÂN DÂN TỈNH TIỀN GIANG",
+        "uid": "fa8faef0-d78b-42b7-89f9-9ba09548f929",
+        "sent_id": 1
+      },
+      "target": {
+        "start": 1,
+        "end": 8,
+        "type": "STATUTE",
+        "preview": "Bản án dân sự sơ thẩm số 07/2023 / DS-ST",
+        "uid": "d0c8f66b-bbf1-4ff0-ac71-d58427b781f8",
+        "sent_id": 4
+      },
+      "relationship": "applies_in",
+      "confidence": 1.0
+    },
+    {
+      "source": {
+        "start": 0,
+        "end": 3,
+        "type": "COURT",
+        "preview": "TÒA ÁN NHÂN DÂN TỈNH TIỀN GIANG",
+        "uid": "fa8faef0-d78b-42b7-89f9-9ba09548f929",
+        "sent_id": 1
+      },
+      "target": {
+        "start": 1,
+        "end": 14,
+        "type": "STATUTE",
+        "preview": "Quyết định đưa vụ án ra xét xử phúc thẩm số 495 / 2023 / QĐ-PT",
+        "uid": "34d7bf94-dcb1-4cb2-a80d-b70e16aaaec8",
+        "sent_id": 5
+      },
+      "relationship": "applies_in",
+      "confidence": 1.0
+    },
+    {
+      "source": {
+        "start": 7,
+        "end": 8,
+        "type": "DATE",
+        "preview": "25/08/2023",
+        "uid": "c136af6d-8e13-4c1c-9833-dab8de6e6a84",
+        "sent_id": 2
+      },
+      "target": {
+        "start": 0,
+        "end": 6,
+        "type": "STATUTE",
+        "preview": "BẢN ÁN 461 / 2023 / DS-PT",
+        "uid": "a347bcbc-05b1-43ed-928b-0eadd251f4c8",
+        "sent_id": 2
+      },
+      "relationship": "marks_effect_of",
+      "confidence": 1.0
+    },
+    {
+      "source": {
+        "start": 0,
+        "end": 6,
+        "type": "STATUTE",
+        "preview": "BẢN ÁN 461 / 2023 / DS-PT",
+        "uid": "a347bcbc-05b1-43ed-928b-0eadd251f4c8",
+        "sent_id": 2
+      },
+      "target": {
+        "start": 9,
+        "end": 13,
+        "type": "COURT",
+        "preview": "Tòa án nhân dân tỉnh Tiền Giang",
+        "uid": "aabcb0df-1664-4187-8d88-e41eb2c808a7",
+        "sent_id": 3
+      },
+      "relationship": "is_enforced_by",
+      "confidence": 1.0
+    },
+    {
+      "source": {
+        "start": 0,
+        "end": 6,
+        "type": "STATUTE",
+        "preview": "BẢN ÁN 461 / 2023 / DS-PT",
+        "uid": "a347bcbc-05b1-43ed-928b-0eadd251f4c8",
+        "sent_id": 2
+      },
+      "target": {
+        "start": 15,
+        "end": 22,
+        "type": "COURT",
+        "preview": "Tòa án nhân dân huyện C , tỉnh Tiền Giang",
+        "uid": "a473e446-730b-46e9-9c16-4c865d954730",
+        "sent_id": 4
+      },
+      "relationship": "is_enforced_by",
+      "confidence": 1.0
+    },
+    {
+      "source": {
+        "start": 1,
+        "end": 6,
+        "type": "DOCID",
+        "preview": "461 / 2023 / DS-PT",
+        "uid": "be1c01c8-1b74-44c2-a518-004b9871ca14",
+        "sent_id": 2
+      },
+      "target": {
+        "start": 9,
+        "end": 13,
+        "type": "COURT",
+        "preview": "Tòa án nhân dân tỉnh Tiền Giang",
+        "uid": "aabcb0df-1664-4187-8d88-e41eb2c808a7",
+        "sent_id": 3
+      },
+      "relationship": "is_issued_by",
+      "confidence": 1.0
+    },
+    {
+      "source": {
+        "start": 1,
+        "end": 6,
+        "type": "DOCID",
+        "preview": "461 / 2023 / DS-PT",
+        "uid": "be1c01c8-1b74-44c2-a518-004b9871ca14",
+        "sent_id": 2
+      },
+      "target": {
+        "start": 15,
+        "end": 22,
+        "type": "COURT",
+        "preview": "Tòa án nhân dân huyện C , tỉnh Tiền Giang",
+        "uid": "a473e446-730b-46e9-9c16-4c865d954730",
+        "sent_id": 4
+      },
+      "relationship": "is_issued_by",
+      "confidence": 1.0
+    },
+    {
+      "source": {
+        "start": 9,
+        "end": 13,
+        "type": "COURT",
+        "preview": "Tòa án nhân dân tỉnh Tiền Giang",
+        "uid": "aabcb0df-1664-4187-8d88-e41eb2c808a7",
+        "sent_id": 3
+      },
+      "target": {
+        "start": 20,
+        "end": 23,
+        "type": "DOCID",
+        "preview": "85/2023 / TLPT-DS",
+        "uid": "a60663be-0b4e-4a57-b686-2f6d41386d12",
+        "sent_id": 3
+      },
+      "relationship": "issues_as",
+      "confidence": 1.0
+    },
+    {
+      "source": {
+        "start": 9,
+        "end": 13,
+        "type": "COURT",
+        "preview": "Tòa án nhân dân tỉnh Tiền Giang",
+        "uid": "aabcb0df-1664-4187-8d88-e41eb2c808a7",
+        "sent_id": 3
+      },
+      "target": {
+        "start": 21,
+        "end": 22,
+        "type": "LOC",
+        "preview": "Tiền Giang",
+        "uid": "7ec94806-fd5f-4a70-a02b-4a9f644193a9",
+        "sent_id": 4
+      },
+      "relationship": "is_located_in",
+      "confidence": 1.0
+    },
+    {
+      "source": {
+        "start": 9,
+        "end": 13,
+        "type": "COURT",
+        "preview": "Tòa án nhân dân tỉnh Tiền Giang",
+        "uid": "aabcb0df-1664-4187-8d88-e41eb2c808a7",
+        "sent_id": 3
+      },
+      "target": {
+        "start": 1,
+        "end": 8,
+        "type": "STATUTE",
+        "preview": "Bản án dân sự sơ thẩm số 07/2023 / DS-ST",
+        "uid": "d0c8f66b-bbf1-4ff0-ac71-d58427b781f8",
+        "sent_id": 4
+      },
+      "relationship": "applies_in",
+      "confidence": 1.0
+    },
+    {
+      "source": {
+        "start": 9,
+        "end": 13,
+        "type": "COURT",
+        "preview": "Tòa án nhân dân tỉnh Tiền Giang",
+        "uid": "aabcb0df-1664-4187-8d88-e41eb2c808a7",
+        "sent_id": 3
+      },
+      "target": {
+        "start": 5,
+        "end": 8,
+        "type": "DOCID",
+        "preview": "07/2023 / DS-ST",
+        "uid": "cb5f8541-cc65-4ec6-ad69-31d77c366596",
+        "sent_id": 4
+      },
+      "relationship": "issues_as",
+      "confidence": 1.0
+    },
+    {
+      "source": {
+        "start": 9,
+        "end": 13,
+        "type": "COURT",
+        "preview": "Tòa án nhân dân tỉnh Tiền Giang",
+        "uid": "aabcb0df-1664-4187-8d88-e41eb2c808a7",
+        "sent_id": 3
+      },
+      "target": {
+        "start": 1,
+        "end": 14,
+        "type": "STATUTE",
+        "preview": "Quyết định đưa vụ án ra xét xử phúc thẩm số 495 / 2023 / QĐ-PT",
+        "uid": "34d7bf94-dcb1-4cb2-a80d-b70e16aaaec8",
+        "sent_id": 5
+      },
+      "relationship": "applies_in",
+      "confidence": 1.0
+    },
+    {
+      "source": {
+        "start": 9,
+        "end": 13,
+        "type": "COURT",
+        "preview": "Tòa án nhân dân tỉnh Tiền Giang",
+        "uid": "aabcb0df-1664-4187-8d88-e41eb2c808a7",
+        "sent_id": 3
+      },
+      "target": {
+        "start": 9,
+        "end": 14,
+        "type": "DOCID",
+        "preview": "495 / 2023 / QĐ-PT",
+        "uid": "d4443484-fabe-4766-be8b-519cae5180ca",
+        "sent_id": 5
+      },
+      "relationship": "issues_as",
+      "confidence": 1.0
+    },
+    {
+      "source": {
+        "start": 20,
+        "end": 23,
+        "type": "DOCID",
+        "preview": "85/2023 / TLPT-DS",
+        "uid": "a60663be-0b4e-4a57-b686-2f6d41386d12",
+        "sent_id": 3
+      },
+      "target": {
+        "start": 15,
+        "end": 22,
+        "type": "COURT",
+        "preview": "Tòa án nhân dân huyện C , tỉnh Tiền Giang",
+        "uid": "a473e446-730b-46e9-9c16-4c865d954730",
+        "sent_id": 4
+      },
+      "relationship": "is_issued_by",
+      "confidence": 1.0
+    },
+    {
+      "source": {
+        "start": 9,
+        "end": 14,
+        "type": "DATE",
+        "preview": "11 tháng 01 năm 2023",
+        "uid": "4a9a4126-9e88-4029-9bfb-7d2d340dda28",
+        "sent_id": 4
+      },
+      "target": {
+        "start": 15,
+        "end": 22,
+        "type": "COURT",
+        "preview": "Tòa án nhân dân huyện C , tỉnh Tiền Giang",
+        "uid": "a473e446-730b-46e9-9c16-4c865d954730",
+        "sent_id": 4
+      },
+      "relationship": "marks_hearing_at",
+      "confidence": 1.0
+    },
+    {
+      "source": {
+        "start": 9,
+        "end": 14,
+        "type": "DATE",
+        "preview": "11 tháng 01 năm 2023",
+        "uid": "4a9a4126-9e88-4029-9bfb-7d2d340dda28",
+        "sent_id": 4
+      },
+      "target": {
+        "start": 1,
+        "end": 8,
+        "type": "STATUTE",
+        "preview": "Bản án dân sự sơ thẩm số 07/2023 / DS-ST",
+        "uid": "d0c8f66b-bbf1-4ff0-ac71-d58427b781f8",
+        "sent_id": 4
+      },
+      "relationship": "marks_effect_of",
+      "confidence": 1.0
+    },
+    {
+      "source": {
+        "start": 15,
+        "end": 22,
+        "type": "COURT",
+        "preview": "Tòa án nhân dân huyện C , tỉnh Tiền Giang",
+        "uid": "a473e446-730b-46e9-9c16-4c865d954730",
+        "sent_id": 4
+      },
+      "target": {
+        "start": 1,
+        "end": 8,
+        "type": "STATUTE",
+        "preview": "Bản án dân sự sơ thẩm số 07/2023 / DS-ST",
+        "uid": "d0c8f66b-bbf1-4ff0-ac71-d58427b781f8",
+        "sent_id": 4
+      },
+      "relationship": "applies_in",
+      "confidence": 1.0
+    },
+    {
+      "source": {
+        "start": 15,
+        "end": 22,
+        "type": "COURT",
+        "preview": "Tòa án nhân dân huyện C , tỉnh Tiền Giang",
+        "uid": "a473e446-730b-46e9-9c16-4c865d954730",
+        "sent_id": 4
+      },
+      "target": {
+        "start": 5,
+        "end": 8,
+        "type": "DOCID",
+        "preview": "07/2023 / DS-ST",
+        "uid": "cb5f8541-cc65-4ec6-ad69-31d77c366596",
+        "sent_id": 4
+      },
+      "relationship": "issues_as",
+      "confidence": 1.0
+    },
+    {
+      "source": {
+        "start": 15,
+        "end": 22,
+        "type": "COURT",
+        "preview": "Tòa án nhân dân huyện C , tỉnh Tiền Giang",
+        "uid": "a473e446-730b-46e9-9c16-4c865d954730",
+        "sent_id": 4
+      },
+      "target": {
+        "start": 1,
+        "end": 14,
+        "type": "STATUTE",
+        "preview": "Quyết định đưa vụ án ra xét xử phúc thẩm số 495 / 2023 / QĐ-PT",
+        "uid": "34d7bf94-dcb1-4cb2-a80d-b70e16aaaec8",
+        "sent_id": 5
+      },
+      "relationship": "applies_in",
+      "confidence": 1.0
+    },
+    {
+      "source": {
+        "start": 15,
+        "end": 22,
+        "type": "COURT",
+        "preview": "Tòa án nhân dân huyện C , tỉnh Tiền Giang",
+        "uid": "a473e446-730b-46e9-9c16-4c865d954730",
+        "sent_id": 4
+      },
+      "target": {
+        "start": 9,
+        "end": 14,
+        "type": "DOCID",
+        "preview": "495 / 2023 / QĐ-PT",
+        "uid": "d4443484-fabe-4766-be8b-519cae5180ca",
+        "sent_id": 5
+      },
+      "relationship": "issues_as",
+      "confidence": 1.0
+    },
+    {
+      "source": {
+        "start": 15,
+        "end": 22,
+        "type": "COURT",
+        "preview": "Tòa án nhân dân huyện C , tỉnh Tiền Giang",
+        "uid": "a473e446-730b-46e9-9c16-4c865d954730",
+        "sent_id": 4
+      },
+      "target": {
+        "start": 1,
+        "end": 12,
+        "type": "LOC",
+        "preview": ": Ấp B , xã T , huyện C , tỉnh Tiền Giang",
+        "uid": "724c897e-cd8e-4a29-86f4-7c09911105b6",
+        "sent_id": 7
+      },
+      "relationship": "is_located_in",
+      "confidence": 1.0
+    },
+    {
+      "source": {
+        "start": 15,
+        "end": 20,
+        "type": "DATE",
+        "preview": "23 tháng 3 năm 2023",
+        "uid": "bb246e20-3a90-4a49-bcdd-0afcba912943",
+        "sent_id": 5
+      },
+      "target": {
+        "start": 1,
+        "end": 14,
+        "type": "STATUTE",
+        "preview": "Quyết định đưa vụ án ra xét xử phúc thẩm số 495 / 2023 / QĐ-PT",
+        "uid": "34d7bf94-dcb1-4cb2-a80d-b70e16aaaec8",
+        "sent_id": 5
+      },
+      "relationship": "marks_effect_of",
+      "confidence": 1.0
+    },
+    {
+      "source": {
+        "start": 3,
+        "end": 5,
+        "type": "PER",
+        "preview": "Ông Nguyễn Văn T",
+        "uid": "fe0b6187-50da-4f3e-8dfc-28ef5c3f0f26",
+        "sent_id": 6
+      },
+      "target": {
+        "start": 1,
+        "end": 12,
+        "type": "LOC",
+        "preview": ": Ấp B , xã T , huyện C , tỉnh Tiền Giang",
+        "uid": "724c897e-cd8e-4a29-86f4-7c09911105b6",
+        "sent_id": 7
+      },
+      "relationship": "resides_in",
+      "confidence": 1.0
+    },
+    {
+      "source": {
+        "start": 3,
+        "end": 5,
+        "type": "PER",
+        "preview": "Ông Nguyễn Văn T",
+        "uid": "fe0b6187-50da-4f3e-8dfc-28ef5c3f0f26",
+        "sent_id": 6
+      },
+      "target": {
+        "start": 1,
+        "end": 15,
+        "type": "LOC",
+        "preview": ": Tổ H , khu B , thị trấn C , huyện C , tỉnh Tiền Giang",
+        "uid": "c6b2fa8c-4732-45c3-ae28-fcc65b005c0b",
+        "sent_id": 9
+      },
+      "relationship": "resides_in",
+      "confidence": 1.0
+    },
+    {
+      "source": {
+        "start": 6,
+        "end": 8,
+        "type": "PER",
+        "preview": "Ông Bùi Quang N",
+        "uid": "e38ad957-9ef8-4bd7-b464-975db8325339",
+        "sent_id": 8
+      },
+      "target": {
+        "start": 1,
+        "end": 15,
+        "type": "LOC",
+        "preview": ": Tổ H , khu B , thị trấn C , huyện C , tỉnh Tiền Giang",
+        "uid": "c6b2fa8c-4732-45c3-ae28-fcc65b005c0b",
+        "sent_id": 9
+      },
+      "relationship": "resides_in",
+      "confidence": 1.0
+    },
+    {
+      "source": {
+        "start": 6,
+        "end": 8,
+        "type": "PER",
+        "preview": "Ông Bùi Quang N",
+        "uid": "e38ad957-9ef8-4bd7-b464-975db8325339",
+        "sent_id": 8
+      },
+      "target": {
+        "start": 1,
+        "end": 12,
+        "type": "LOC",
+        "preview": ": Ấp B , xã T , huyện C , tỉnh Tiền Giang",
+        "uid": "e88fc1d2-4a6f-4ded-8ba1-6cea5cb9c564",
+        "sent_id": 11
+      },
+      "relationship": "resides_in",
+      "confidence": 1.0
+    },
+    {
+      "source": {
+        "start": 3,
+        "end": 5,
+        "type": "PER",
+        "preview": "Bà Nguyễn Thị S",
+        "uid": "ce791ec4-f857-47ea-ab34-5829f0a67b26",
+        "sent_id": 10
+      },
+      "target": {
+        "start": 1,
+        "end": 12,
+        "type": "LOC",
+        "preview": ": Ấp B , xã T , huyện C , tỉnh Tiền Giang",
+        "uid": "e88fc1d2-4a6f-4ded-8ba1-6cea5cb9c564",
+        "sent_id": 11
+      },
+      "relationship": "resides_in",
+      "confidence": 1.0
+    }
+  ],
+  "sentences": [
+    {
+      "tokens": [
+        "Bản án",
+        "về",
+        "tranh chấp",
+        "đòi",
+        "quyền",
+        "sử dụng",
+        "đất",
+        "số",
+        "461",
+        "/",
+        "2023",
+        "/",
+        "DS-PT"
+      ],
+      "entities": [
+        {
+          "start": 8,
+          "end": 13,
+          "type": "DOCID",
+          "preview": "461 / 2023 / DS-PT",
+          "uid": "c92b2dd9-ca21-440a-b32f-2a3ed7bde38d"
+        }
+      ]
+    },
+    {
+      "tokens": [
+        "TÒA ÁN",
+        "NHÂN DÂN TỈNH",
+        "TIỀN GIANG"
+      ],
+      "entities": [
+        {
+          "start": 2,
+          "end": 3,
+          "type": "LOC",
+          "preview": "TIỀN GIANG",
+          "uid": "13913529-a8a4-4808-8e3a-02d28d9fe755"
+        },
+        {
+          "start": 0,
+          "end": 3,
+          "type": "COURT",
+          "preview": "TÒA ÁN NHÂN DÂN TỈNH TIỀN GIANG",
+          "uid": "fa8faef0-d78b-42b7-89f9-9ba09548f929"
+        }
+      ]
+    },
+    {
+      "tokens": [
+        "BẢN ÁN",
+        "461",
+        "/",
+        "2023",
+        "/",
+        "DS-PT",
+        "NGÀY",
+        "25/08/2023",
+        "VỀ",
+        "TRANH CHẤP",
+        "ĐÒI",
+        "QUYỀN",
+        "SỬ DỤNG",
+        "ĐẤT"
+      ],
+      "entities": [
+        {
+          "start": 7,
+          "end": 8,
+          "type": "DATE",
+          "preview": "25/08/2023",
+          "uid": "c136af6d-8e13-4c1c-9833-dab8de6e6a84"
+        },
+        {
+          "start": 0,
+          "end": 6,
+          "type": "STATUTE",
+          "preview": "BẢN ÁN 461 / 2023 / DS-PT",
+          "uid": "a347bcbc-05b1-43ed-928b-0eadd251f4c8"
+        },
+        {
+          "start": 1,
+          "end": 6,
+          "type": "DOCID",
+          "preview": "461 / 2023 / DS-PT",
+          "uid": "be1c01c8-1b74-44c2-a518-004b9871ca14"
+        }
+      ]
+    },
+    {
+      "tokens": [
+        "Ngày",
+        "25",
+        "tháng",
+        "8",
+        "năm",
+        "2023",
+        ",",
+        "tại",
+        "trụ sở",
+        "Tòa án",
+        "nhân dân",
+        "tỉnh",
+        "Tiền Giang",
+        "xét xử",
+        "phúc thẩm",
+        "công khai",
+        "vụ",
+        "án",
+        "thụ lý",
+        "số",
+        "85/2023",
+        "/",
+        "TLPT-DS",
+        "ngày",
+        "08",
+        "tháng",
+        "3",
+        "năm",
+        "2023",
+        "về",
+        "việc",
+        "tranh chấp",
+        "\"",
+        "Đòi",
+        "quyền",
+        "sử dụng",
+        "đất",
+        "\"",
+        "."
+      ],
+      "entities": [
+        {
+          "start": 12,
+          "end": 13,
+          "type": "LOC",
+          "preview": "Tiền Giang",
+          "uid": "1adc327c-83b6-4544-9f7b-f7a64453a7d6"
+        },
+        {
+          "start": 24,
+          "end": 29,
+          "type": "DATE",
+          "preview": "08 tháng 3 năm 2023",
+          "uid": "bea573ac-055f-4528-bb3b-33b08aae07fa"
+        },
+        {
+          "start": 9,
+          "end": 13,
+          "type": "COURT",
+          "preview": "Tòa án nhân dân tỉnh Tiền Giang",
+          "uid": "aabcb0df-1664-4187-8d88-e41eb2c808a7"
+        },
+        {
+          "start": 20,
+          "end": 23,
+          "type": "DOCID",
+          "preview": "85/2023 / TLPT-DS",
+          "uid": "a60663be-0b4e-4a57-b686-2f6d41386d12"
+        }
+      ]
+    },
+    {
+      "tokens": [
+        "Do",
+        "Bản án",
+        "dân sự",
+        "sơ thẩm",
+        "số",
+        "07/2023",
+        "/",
+        "DS-ST",
+        "ngày",
+        "11",
+        "tháng",
+        "01",
+        "năm",
+        "2023",
+        "của",
+        "Tòa án",
+        "nhân dân",
+        "huyện",
+        "C",
+        ",",
+        "tỉnh",
+        "Tiền Giang",
+        "bị",
+        "kháng cáo",
+        "."
+      ],
+      "entities": [
+        {
+          "start": 21,
+          "end": 22,
+          "type": "LOC",
+          "preview": "Tiền Giang",
+          "uid": "7ec94806-fd5f-4a70-a02b-4a9f644193a9"
+        },
+        {
+          "start": 9,
+          "end": 14,
+          "type": "DATE",
+          "preview": "11 tháng 01 năm 2023",
+          "uid": "4a9a4126-9e88-4029-9bfb-7d2d340dda28"
+        },
+        {
+          "start": 15,
+          "end": 22,
+          "type": "COURT",
+          "preview": "Tòa án nhân dân huyện C , tỉnh Tiền Giang",
+          "uid": "a473e446-730b-46e9-9c16-4c865d954730"
+        },
+        {
+          "start": 1,
+          "end": 8,
+          "type": "STATUTE",
+          "preview": "Bản án dân sự sơ thẩm số 07/2023 / DS-ST",
+          "uid": "d0c8f66b-bbf1-4ff0-ac71-d58427b781f8"
+        },
+        {
+          "start": 5,
+          "end": 8,
+          "type": "DOCID",
+          "preview": "07/2023 / DS-ST",
+          "uid": "cb5f8541-cc65-4ec6-ad69-31d77c366596"
+        }
+      ]
+    },
+    {
+      "tokens": [
+        "Theo",
+        "Quyết định",
+        "đưa",
+        "vụ",
+        "án",
+        "ra",
+        "xét xử",
+        "phúc thẩm",
+        "số",
+        "495",
+        "/",
+        "2023",
+        "/",
+        "QĐ-PT",
+        "ngày",
+        "23",
+        "tháng",
+        "3",
+        "năm",
+        "2023",
+        ",",
+        "giữa",
+        "các",
+        "đương sự",
+        ":"
+      ],
+      "entities": [
+        {
+          "start": 15,
+          "end": 20,
+          "type": "DATE",
+          "preview": "23 tháng 3 năm 2023",
+          "uid": "bb246e20-3a90-4a49-bcdd-0afcba912943"
+        },
+        {
+          "start": 1,
+          "end": 14,
+          "type": "STATUTE",
+          "preview": "Quyết định đưa vụ án ra xét xử phúc thẩm số 495 / 2023 / QĐ-PT",
+          "uid": "34d7bf94-dcb1-4cb2-a80d-b70e16aaaec8"
+        },
+        {
+          "start": 9,
+          "end": 14,
+          "type": "DOCID",
+          "preview": "495 / 2023 / QĐ-PT",
+          "uid": "d4443484-fabe-4766-be8b-519cae5180ca"
+        }
+      ]
+    },
+    {
+      "tokens": [
+        "-",
+        "Nguyên đơn",
+        ":",
+        "Ông",
+        "Nguyễn Văn T",
+        ",",
+        "sinh",
+        "năm",
+        "1955",
+        "(",
+        "có mặt",
+        ")",
+        ";"
+      ],
+      "entities": [
+        {
+          "start": 3,
+          "end": 5,
+          "type": "PER",
+          "preview": "Ông Nguyễn Văn T",
+          "uid": "fe0b6187-50da-4f3e-8dfc-28ef5c3f0f26"
+        }
+      ]
+    },
+    {
+      "tokens": [
+        "Địa chỉ",
+        ":",
+        "Ấp B",
+        ",",
+        "xã",
+        "T",
+        ",",
+        "huyện",
+        "C",
+        ",",
+        "tỉnh",
+        "Tiền Giang",
+        "."
+      ],
+      "entities": [
+        {
+          "start": 1,
+          "end": 12,
+          "type": "LOC",
+          "preview": ": Ấp B , xã T , huyện C , tỉnh Tiền Giang",
+          "uid": "724c897e-cd8e-4a29-86f4-7c09911105b6"
+        }
+      ]
+    },
+    {
+      "tokens": [
+        "Người",
+        "đại diện",
+        "theo",
+        "ủy",
+        "quyền",
+        ":",
+        "Ông",
+        "Bùi Quang N",
+        ",",
+        "sinh",
+        "năm",
+        "1956",
+        "(",
+        "có mặt",
+        ")",
+        ";"
+      ],
+      "entities": [
+        {
+          "start": 6,
+          "end": 8,
+          "type": "PER",
+          "preview": "Ông Bùi Quang N",
+          "uid": "e38ad957-9ef8-4bd7-b464-975db8325339"
+        }
+      ]
+    },
+    {
+      "tokens": [
+        "Địa chỉ",
+        ":",
+        "Tổ H",
+        ",",
+        "khu",
+        "B",
+        ",",
+        "thị trấn",
+        "C",
+        ",",
+        "huyện",
+        "C",
+        ",",
+        "tỉnh",
+        "Tiền Giang",
+        "."
+      ],
+      "entities": [
+        {
+          "start": 1,
+          "end": 15,
+          "type": "LOC",
+          "preview": ": Tổ H , khu B , thị trấn C , huyện C , tỉnh Tiền Giang",
+          "uid": "c6b2fa8c-4732-45c3-ae28-fcc65b005c0b"
+        }
+      ]
+    },
+    {
+      "tokens": [
+        "-",
+        "Bị đơn",
+        ":",
+        "Bà",
+        "Nguyễn Thị S",
+        ",",
+        "sinh",
+        "năm",
+        "1969",
+        ";"
+      ],
+      "entities": [
+        {
+          "start": 3,
+          "end": 5,
+          "type": "PER",
+          "preview": "Bà Nguyễn Thị S",
+          "uid": "ce791ec4-f857-47ea-ab34-5829f0a67b26"
+        }
+      ]
+    },
+    {
+      "tokens": [
+        "Địa chỉ",
+        ":",
+        "Ấp B",
+        ",",
+        "xã",
+        "T",
+        ",",
+        "huyện",
+        "C",
+        ",",
+        "tỉnh",
+        "Tiền Giang",
+        "."
+      ],
+      "entities": [
+        {
+          "start": 1,
+          "end": 12,
+          "type": "LOC",
+          "preview": ": Ấp B , xã T , huyện C , tỉnh Tiền Giang",
+          "uid": "e88fc1d2-4a6f-4ded-8ba1-6cea5cb9c564"
+        }
+      ]
+    }
+  ],
+  "extraction_level": "token"
+}
